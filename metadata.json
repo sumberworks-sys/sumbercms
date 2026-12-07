@@ -1,0 +1,6 @@
+{
+  "name": "Meridian XML CMS",
+  "description": "Dynamic Content Management System powered by XML file storage, featuring a responsive public website, server-verified CAPTCHA contact forms, and a secure Admin Panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
